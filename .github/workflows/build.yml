@@ -9,6 +9,14 @@ on: [pull_request, push]
 jobs:
   build:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - mod: HUD
+            minecraft: '1.21.1'
+    defaults:
+      run:
+        working-directory: ${{ matrix.mod }}/${{ matrix.minecraft }}
     steps:
       - name: checkout repository
         uses: actions/checkout@v6
@@ -26,5 +34,5 @@ jobs:
       - name: capture build artifacts
         uses: actions/upload-artifact@v7
         with:
-          name: Artifacts
-          path: build/libs/
+          name: ${{ matrix.mod }}-${{ matrix.minecraft }}
+          path: ${{ matrix.mod }}/${{ matrix.minecraft }}/build/libs/

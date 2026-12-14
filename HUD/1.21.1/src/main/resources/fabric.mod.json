@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lumex-client-mods",
+  "version": "${version}",
+  "name": "Lumex Client Mods",
+  "description": "Configurable in-game HUD modules for Lumex Client.",
+  "license": "CC0-1.0",
+  "icon": "assets/lumex-client-mods/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.freetime.LumexClientMods"]
+  },
+
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
