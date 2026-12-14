@@ -10,4 +10,4 @@ pluginManagement {
 }
 
 // Should match your modid
-rootProject.name = 'lumex-client-mods'
+rootProject.name = 'lumex-client-hud'

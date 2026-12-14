@@ -25,7 +25,7 @@ import org.slf4j.LoggerFactory;
 public class LumexClientMods implements ClientModInitializer {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(
-        "lumex-client-mods"
+        "lumex-client-hud"
     );
     private final Path config = FabricLoader.getInstance()
         .getConfigDir()
@@ -51,10 +51,10 @@ public class LumexClientMods implements ClientModInitializer {
         loadSettings();
         KeyMapping menu = KeyBindingHelper.registerKeyBinding(
             new KeyMapping(
-                "key.lumex-client-mods.menu",
+                "key.lumex-client-hud.menu",
                 InputConstants.Type.KEYSYM,
                 GLFW.GLFW_KEY_RIGHT_SHIFT,
-                "key.categories.lumex-client-mods"
+                "key.categories.lumex-client-hud"
             )
         );
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
@@ -216,7 +216,7 @@ public class LumexClientMods implements ClientModInitializer {
 
         private Component label(Module module) {
             return Component.translatable(
-                "lumex-client-mods.module.toggle",
+                "lumex-client-hud.module.toggle",
                 module.label,
                 Component.translatable(
                     module.enabled ? "options.on" : "options.off"

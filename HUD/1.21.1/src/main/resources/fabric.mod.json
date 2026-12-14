@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "id": "lumex-client-mods",
+  "id": "lumex-client-hud",
   "version": "${version}",
-  "name": "Lumex Client Mods",
+  "name": "Lumex Client HUD",
   "description": "Configurable in-game HUD modules for Lumex Client.",
   "license": "CC0-1.0",
-  "icon": "assets/lumex-client-mods/icon.png",
+  "icon": "assets/lumex-client-hud/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": ["com.freetime.LumexClientMods"]
